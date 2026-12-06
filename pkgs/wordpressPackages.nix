@@ -139,9 +139,9 @@ makeScope newScope (
       };
       generic-oidc = {
         pname = "wp-generic-oidc";
-        version = "3.11.5";
+        version = "3.11.7";
         id = "daggerhart-openid-connect-generic";
-        hash = "sha256-4zYEtPKy+O/FKSi7az7uiywFSIeQkXUSa817rJ6kEAo=";
+        hash = "sha256-StPHd4yuGcnpCDRDyO4Mi5y2jsFjxot0McDOVNPLFMU=";
       };
       gutenberg-carousel = {
         pname = "wp-gutenberg-carousel";
