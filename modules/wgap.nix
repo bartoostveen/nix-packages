@@ -10,6 +10,7 @@ let
     # keep-sorted start
     all
     any
+    elemAt
     escapeShellArg
     filter
     filterAttrsRecursive
@@ -23,6 +24,7 @@ let
     mkOption
     mkPackageOption
     optional
+    split
     types
     # keep-sorted end
     ;
@@ -34,16 +36,16 @@ let
     bool
     either
     enum
-    first
     ints
     listOf
     nullOr
     path
-    split
     str
     submodule
     # keep-sorted end
     ;
+
+  first = elemAt 0;
 
   cfg = config.services.wgap;
 
