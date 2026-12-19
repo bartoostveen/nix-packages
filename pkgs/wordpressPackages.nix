@@ -157,9 +157,9 @@ makeScope newScope (
       };
       opengraph = {
         pname = "opengraph";
-        version = "3.1.0";
+        version = "3.1.1";
         id = "opengraph";
-        hash = "sha256-Kges7BS+xSAkyGsAbpO3tyv8ygrhrUQK1FITta3weNM=";
+        hash = "sha256-bYOuviIgHnoyhOWxI9kqkfO+xKBdtrLA7mjrMo3VZRo=";
       };
       view-transitions = {
         pname = "wp-view-transitions";
