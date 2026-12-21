@@ -1,5 +1,6 @@
 {
   lib,
+  callPackage,
   php,
   fetchFromGitHub,
   nix-update-script,
@@ -28,8 +29,15 @@ php.buildComposerProject2 (finalAttrs: {
     cp -R ./. $out
     runHook postInstall
   '';
-  
-  passthru.updateScript = nix-update-script { };
+
+  passthru = {
+    updateScript = nix-update-script { };
+
+    # Because overriding vendorHash doesn't work with buildComposerProject2
+    rc =
+      lib.trace "antispam-bee.rc: this passthru attribute is likely to be removed in the near future"
+        (callPackage ./rc.nix { });
+  };
 
   meta = {
     description = "Another popular solution to fight spam is Antispam Bee“ – Matt Mullenweg, Q&A WordCamp Europe 2014";
@@ -37,7 +45,6 @@ php.buildComposerProject2 (finalAttrs: {
     changelog = "https://github.com/pluginkollektiv/antispam-bee/blob/${finalAttrs.src.rev}/CHANGELOG.md";
     license = lib.licenses.gpl2Only;
     maintainers = with lib.maintainers; [ bartoostveen ];
-    mainProgram = "antispam-bee";
     platforms = lib.platforms.all;
   };
 })
