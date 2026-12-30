@@ -45,7 +45,7 @@ python3Packages.buildPythonApplication {
     "uv_build"
   ];
 
-  passthru.updateScript = nix-update-script { };
+  passthru.updateScript = nix-update-script { extraArgs = [ "--version=branch=main" ]; };
 
   meta = {
     description = "Small daemon to automatically peer with preconfigured Wireguard peers";
