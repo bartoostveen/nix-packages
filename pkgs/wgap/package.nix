@@ -32,9 +32,9 @@ python3Packages.buildPythonApplication {
     python3Packages.uv-build
   ];
 
-  dependencies = with python3Packages; [
-    ifaddr
-    pynacl
+  dependencies = [
+    python3Packages.ifaddr
+    python3Packages.pynacl
   ];
 
   pythonImportsCheck = [
