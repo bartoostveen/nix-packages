@@ -7,18 +7,18 @@
 
 buildGoModule (_finalAttrs: {
   pname = "uptime-kuma-matrix";
-  version = "0-unstable-2026-08-05";
+  version = "0-unstable-2027-01-01";
 
   __structuredAttrs = true;
   strictDeps = true;
 
   src = fetchgit {
     url = "https://forge.koenoostveen.nl/koen/uptimekuma-matrix.git";
-    rev = "5cc7cd54e113d4bc05b75e26e2045b94a33f494a";
-    hash = "sha256-Kc6qVpVbc4z9aXzpj7jKppENRXfIuRiwIaOubt0y20w=";
+    rev = "90e06420c7ef4e02e67bc13bb9af04a571967128";
+    hash = "sha256-gJhFFKSIL+dycOhW0eVvE2yiRNjQ/hKBdn3kHf+ntcQ=";
   };
 
-  vendorHash = "sha256-w/ZmNmM9MKnn9UN++ZvVfroRW8KMJHiZddJU0R8gcBE=";
+  vendorHash = "sha256-2FAqa7FNtFo7z3EqFKMESFLUx84b+KEy0VlUe1b2SBA=";
 
   ldflags = [ "-s" ];
 
